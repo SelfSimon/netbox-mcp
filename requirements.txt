@@ -1,5 +1,5 @@
 mcp>=2.3,<3
-fastmcp>=4.2.2,<5
+fastmcp>=4.2.6,<5
 pydantic>=2.14.4
 httpx>=0.28.1
 python-dotenv>=1.2.4
